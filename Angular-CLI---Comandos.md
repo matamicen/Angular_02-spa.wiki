@@ -5,5 +5,5 @@ terminal> ng new my-app <br>
 terminal> ng serve -o
 
 **Crea componente**<br>
-terminal> ng g c nombre_del_componente
+terminal> ng g c nombre_del_componente  / ng g c components/heroe -is  (is) no crea el template CSS
 
