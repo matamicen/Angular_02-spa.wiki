@@ -16,6 +16,8 @@ git remote add origin https://matademobit@bitbucket.org/matademobit/demosts3.git
 **o si ya esta apuntando a un REPO y se desea cambiarlo se debe setear asi la nueva URL del REPO:**
  <br>
 git remote set-url origin https://matademobit@bitbucket.org/matademobit/demosts3.git <br>
+**Para saber a donde apunta el Repo remoto:**
+git remote -v
 
 # Paso 4)
 **Hago los commit en Visual Studio CODE** y luego:
