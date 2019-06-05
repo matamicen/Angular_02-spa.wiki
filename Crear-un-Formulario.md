@@ -18,10 +18,19 @@ imports: [
 ```
 import { NgForm } from '@angular/forms';
 ...
+ creoHeroe = {
+    nombre: '',
+    bio: '' ,
+    img: '',
+    aparicion: '',
+    casa:''
+   }
+...
   guardar(forma:NgForm) {
     console.log("guardo los cambios");
     console.log("NgForm forma: ", forma);
     console.log("forma value: ", forma.value);
+    console.log("creoHeroe ", this.creoHeroe);
 }
 ```
 
