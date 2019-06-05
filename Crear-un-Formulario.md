@@ -28,4 +28,14 @@ import { NgForm } from '@angular/forms';
 4) se agrega al HTML del formulario: <br>
 ```
 <form (ngSubmit)="guardar(forma)" #forma="ngForm"  >
+...
+   <input type="text" class="form-control" id="exampleInputEmail1"
+     aria-describedby="emailHelp" 
+      placeholder="Nombre"
+       name="nombre"
+       [(ngModel)]="creoHeroe.nombre"
+       >
+...
+<button type="submit" class="btn btn-primary">Submit</button>
+</form>
 ```
