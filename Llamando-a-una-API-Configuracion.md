@@ -36,6 +36,25 @@ import 'rxjs/Rx';
 
 ```
 
+**7) Llamo a la API, este ejemplo es un HTTP GET** <br>
+```
+getHeroesAPI(){
+
+  console.log("llama a getHeroes API");
+
+   let header = new Headers({'Content-Type':'application/json'});
+   let heroesURL = "http://localhost:8080/heroes";
+
+    return this.http.get(heroesURL, {headers: header})
+       .map(res =>{
+         console.log(res.json());
+         console.log("entro positivo REST getHeroesAPI")
+         this.heroes = res.json();
+         return res.json();
+       }, err => console.log("error: "+err.json()));
+   }
+
+```
 
 
 
