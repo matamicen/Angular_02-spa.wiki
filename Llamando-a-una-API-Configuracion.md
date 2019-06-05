@@ -36,7 +36,7 @@ import 'rxjs/Rx';
 
 ```
 
-**7) Llamo a la API, este ejemplo es un HTTP GET** <br>
+**7) Llamo a la API en el Servicio , este ejemplo es un HTTP GET** <br>
 ```
 getHeroesAPI(){
 
@@ -53,6 +53,28 @@ getHeroesAPI(){
          return res.json();
        }, err => console.log("error: "+err.json()));
    }
+
+```
+
+**8) Ahora desde un componente llamo al metodo del servicio que llama la API** <br>
+```
+ngOnInit() {
+    
+  //  this.heroes = this.heroesService.getHeroes();
+  this.heroesService.getHeroesAPI()
+  .subscribe(data => {
+    console.log(data)
+    this.heroes = data.results;
+  },
+     error => {
+       console.log("fallo el call de la API");
+     
+       console.log(error)
+     });
+
+    console.log(this.heroes);
+  
+  }
 
 ```
 
