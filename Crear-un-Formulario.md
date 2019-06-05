@@ -12,4 +12,15 @@ imports: [
 ...
 ```
 
-2) 
+**2) Copio el primer form que vemos en bootstrap y lo adaptamos con los campos que necesitamos** <br>
+
+**3) se le agrega al componente del formulario:** <br>
+```
+import { NgForm } from '@angular/forms';
+...
+  guardar(forma:NgForm) {
+    console.log("guardo los cambios");
+    console.log("NgForm forma: ", forma);
+    console.log("forma value: ", forma.value);
+}
+```
