@@ -24,3 +24,8 @@ import { NgForm } from '@angular/forms';
     console.log("forma value: ", forma.value);
 }
 ```
+
+4) se agrega al HTML del formulario: <br>
+```
+<form (ngSubmit)="guardar(forma)" #forma="ngForm"  >
+```
